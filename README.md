@@ -24,3 +24,11 @@ Sebelum memulai, pastikan Anda memiliki:
 
 ## 🔑 Konfigurasi LambdaTest
 Agar skrip dapat terhubung ke cloud LambdaTest, Anda perlu mengatur kredensial. Disarankan menggunakan **Environment Variables** agar kunci rahasia Anda tidak terekspos di kode.
+
+Sebelum menjalankan `testing.py`, isi dua variabel ini di PowerShell (jangan ditulis di dalam kode):
+
+```powershell
+$env:LT_USERNAME = "username_kamu"
+$env:LT_ACCESS_KEY = "access_key_kamu"
+python testing.py
+```

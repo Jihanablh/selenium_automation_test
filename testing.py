@@ -1,10 +1,11 @@
 from selenium import webdriver
 from selenium.webdriver.common.by import By
+import os
 import time
 
 # --- SETUP KREDENSIAL ---
-username = "jihannabilah624"  # Ganti
-access_key = "LT_jPmVCl9oWJsWNGFOJGktJMsZQnmCHbqV0Z8OnCT2G0hr70Q" # Ganti
+username = os.environ["LT_USERNAME"]
+access_key = os.environ["LT_ACCESS_KEY"]
 grid_url = f"https://{username}:{access_key}@hub.lambdatest.com/wd/hub"
 
 # Kita buat list konfigurasi untuk 2 browser berbeda
